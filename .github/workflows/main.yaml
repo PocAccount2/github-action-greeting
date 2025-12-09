@@ -1,0 +1,22 @@
+name: main workflow
+
+on:
+  pull_request
+
+
+jobs:
+
+  greeting:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: greeting
+      run: |
+         echo hello ${{ github.event.pull_request.user.login }}
+         echo "pull request with title: ${{ github.event.pull_request.title }} in process" 
+
+      
+      
+      
+             
+            
